@@ -1,0 +1,111 @@
+body.active-modal {
+    overflow-y: hidden;
+}
+
+.btn-modal {
+    padding: 10px 20px;
+    display: block;
+    margin: 100px auto 0;
+    font-size: 18px;
+}
+
+
+
+.modal,
+.overlay {
+    width: 100vw;
+    height: 100vh;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    position: fixed;
+    /* border: 2px solid #3d9e1a; */
+    
+}
+
+.overlay {
+    background: rgba(49, 49, 49, 0.8);
+}
+
+.modal-content {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    line-height: 3;
+    background: #f1f1f1;
+    padding: 14px 28px;
+    border-radius: 3px;
+    width: 600px;
+    height: 700px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    /* border: 2px solid #3d9e1a; */
+    overflow: auto;
+    z-index: 1000;
+}
+
+.close-modal {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    padding: 5px 7px;
+    
+}
+.close-modal:hover {
+    background-color: darkred;
+}
+
+form {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  max-width: 1000px;
+  margin: auto;
+  padding: 20px;
+  background-color: #fff;
+  border-radius: 8px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-group label {
+  margin-bottom: 6px;
+  font-weight: 500;
+}
+
+.form-group input,
+.form-group select {
+  padding: 10px;
+  font-size: 14px;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+  box-sizing: border-box;
+}
+
+button[type='submit'] {
+  grid-column: span 2;
+  padding: 12px 20px;
+  font-size: 16px;
+  background-color: #3d9e1a;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  justify-self: start;
+}
+
+button[type='submit']:hover {
+  background-color: #2e7c13;
+}
+
+@media (max-width: 600px) {
+  button[type='submit'] {
+    grid-column: span 1;
+    width: 100%;
+    justify-self: stretch;
+  }
+}

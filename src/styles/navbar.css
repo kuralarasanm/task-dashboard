@@ -1,0 +1,120 @@
+.navbar {
+    width: 100%;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 2px solid gray;
+    padding: 0 20px;
+    flex-wrap: wrap;
+}
+.menu-icon {
+    font-size: 25px;
+    cursor: pointer;
+}
+
+.navbar-search {
+    flex: 1;
+    margin-left: 30px;
+    min-width: 200px;
+}
+.navbar-search input {
+    width: 20em;
+    padding: 8px 8px 8px 32px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 16px;
+}
+
+.navbar-end {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.navbar-end .notification {
+    font-size: 24px;
+    cursor: pointer;
+}
+
+.profile-image {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+.dropdown {
+    border: 1px solid #9e1414;
+    padding: 0;
+    list-style-type: none;
+    width: 150px;
+    background-color: white;
+    box-shadow: -2px 2px 81px -27px rgba(0, 0, 0, 0.449);
+    position: absolute;
+    top: 60px;
+    right: 90px;
+    visibility: hidden;
+    z-index: 1000;
+}
+
+.dropdown a {
+    text-decoration: none;
+    color: black;
+    display: block;
+    padding: 10px;
+    border-bottom: 1px solid #515151;
+}
+.dropdown .profile-item:last-child a {
+    color: red;
+}
+.dropdown .profile-item:last-child a:hover {
+    color: white;
+    background-color: red;
+}
+
+.dropdown a:hover {
+    color: white;
+    background-color: rgb(31, 146, 204);
+}
+
+.drop-has-sub:hover .dropdown {
+    visibility: visible;
+}
+
+.profile-name {
+    display: flex;
+    flex-direction: column;
+    font-size: 14px;
+}
+
+/* --- Media Queries for Responsiveness --- */
+@media (max-width: 768px) {
+    
+    .dropdown {
+        right: 10px;
+        visibility: hidden;
+    }
+
+    .drop-has-sub:hover .dropdown {
+    visibility: visible;
+}
+
+    .profile-name {
+        display: none;
+    }
+}
+
+@media (max-width: 570px) {
+
+    .navbar-search input{
+        width: 15em;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .navbar-search input{
+        width: 10em;
+    }
+}
